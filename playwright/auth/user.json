@@ -1,0 +1,30 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://bixacademy.socialmm.in",
+      "localStorage": [
+        {
+          "name": "bix-accent",
+          "value": "Indigo"
+        },
+        {
+          "name": "bixacademy_refresh_token",
+          "value": "45b767778bd2d2d58dea1a09a04fe9057fe245bc51fdd4073699dcee34f59e8156ff5b82fa0ecff4976310140101d728"
+        },
+        {
+          "name": "bixacademy_user",
+          "value": "{\"id\":\"3a6b15e1-4c18-47ca-acff-2499e718a2df\",\"email\":\"iammadhankumar.s@gmail.com\",\"role\":\"trainer\",\"name\":\"Madhan Kumar S\"}"
+        },
+        {
+          "name": "bix-theme",
+          "value": "light"
+        },
+        {
+          "name": "bixacademy_access_token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzYTZiMTVlMS00YzE4LTQ3Y2EtYWNmZi0yNDk5ZTcxOGEyZGYiLCJyb2xlIjoidHJhaW5lciIsImVtYWlsIjoiaWFtbWFkaGFua3VtYXIuc0BnbWFpbC5jb20iLCJpYXQiOjE3OTgwMTM0MzgsImV4cCI6MTc5ODAxNDMzOH0.MxlXQdunQLhCGdeG0h3pBukKjwas9iOTu70bhiGgLyc"
+        }
+      ]
+    }
+  ]
+}
